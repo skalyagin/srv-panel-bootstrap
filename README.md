@@ -3,4 +3,4 @@
 ## 1. Запуск скрипта на VPS
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/skalyagin/srv-panel-bootstrap/main/srv-panel-bootstrap.sh
+curl -fsSL https://raw.githubusercontent.com/skalyagin/srv-panel-bootstrap/main/srv-panel-bootstrap.sh | bash
